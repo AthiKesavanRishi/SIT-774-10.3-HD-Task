@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Recipe Recommender</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+<div class="logo">🍳 AI Recipe Recommender</div>
+
+<div class="nav-links">
+<a href="#">Home</a>
+<a href="#recipes">Recipes</a>
+<a href="#planner">Meal Planner</a>
+<a href="#assistant">AI Assistant</a>
+<a href="#favorites">Favorites</a>
+</div>
+</nav>
+
+<header class="hero">
+<h1>Cook Smarter with AI</h1>
+<p>Personalised recipes based on ingredients, preferences, cuisine and health goals.</p>
+</header>
+
+<section class="preferences-section">
+
+<h2>Your Preferences</h2>
+
+<div class="preference-grid">
+
+<div>
+<label>Dietary Preference</label>
+<select id="dietFilter">
+<option value="all">All</option>
+<option value="vegetarian">Vegetarian</option>
+<option value="vegan">Vegan</option>
+<option value="high-protein">High Protein</option>
+<option value="low-calorie">Low Calorie</option>
+</select>
+</div>
+
+<div>
+<label>Preferred Cuisine</label>
+<select id="cuisineFilter">
+<option value="all">All</option>
+<option value="italian">Italian</option>
+<option value="indian">Indian</option>
+<option value="chinese">Chinese</option>
+<option value="mexican">Mexican</option>
+</select>
+</div>
+
+</div>
+</section>
+
+<section class="search-section">
+
+<h2>Search by Ingredients</h2>
+
+<input
+id="ingredientInput"
+placeholder="Example: tomato, cheese, pasta"
+>
+
+<button onclick="findRecipes()">
+Find Recipes
+</button>
+
+</section>
+
+<section id="recipes" class="recipe-grid"></section>
+
+<section id="planner" class="meal-planner">
+
+<h2>Weekly Meal Planner</h2>
+
+<div class="planner-grid">
+<div>Monday – Pasta Alfredo</div>
+<div>Tuesday – Veggie Stir Fry</div>
+<div>Wednesday – Grilled Chicken Salad</div>
+<div>Thursday – Tomato Soup</div>
+<div>Friday – Quinoa Bowl</div>
+<div>Saturday – Oats Pancakes</div>
+<div>Sunday – Family Dinner Special</div>
+</div>
+
+</section>
+
+<section id="favorites">
+
+<h2>Saved Favourite Recipes ❤️</h2>
+
+<div id="favouritesList"></div>
+
+</section>
+
+<section id="assistant" class="chat-section">
+
+<h2>AI Cooking Assistant</h2>
+
+<div id="chatBox">
+<p><strong>AI:</strong> Hi! Ask me what you'd like to cook today 👩‍🍳</p>
+</div>
+
+<input
+id="chatInput"
+placeholder="Ask: What can I cook with eggs and rice?"
+>
+
+<button onclick="askAssistant()">Send</button>
+
+</section>
+
+<footer>
+<p>© 2026 AI Recipe Recommender | Powered by Smart Recommendation Logic</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
